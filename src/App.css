@@ -1,0 +1,70 @@
+.users__title--accent {
+  color: red;
+}
+
+.users__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.users__item {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: black;
+  padding: 15px;
+  cursor: pointer;
+  border-radius: 15px;
+}
+
+.users__item-img {
+  border-radius: 15px;
+}
+
+.users__actions {
+  display: flex;
+  flex-direction: column;
+}
+
+.users__actions-fieldset {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.users__actions-label {
+  display: flex;
+  flex-direction: column;
+}
+
+.users__pagination {
+  display: flex;
+  justify-content: space-between;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: #0008;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.modal__content {
+  position: relative;
+  background: white;
+  padding: 60px;
+  border-radius: 15px;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal__content-close {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+}
